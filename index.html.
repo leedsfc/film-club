@@ -1,0 +1,36 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Film Club Archive</title>
+<style>
+body {
+  background: #121212;
+  color: #eeeeee;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 60px 20px;
+}
+h1 {
+  color: #d4af37;
+  font-size: 42px;
+}
+p {
+  max-width: 600px;
+  margin: 20px auto;
+  line-height: 1.7;
+}
+</style>
+</head>
+<body>
+<h1>Film Club</h1>
+<h2>A Celebration of Cinema</h2>
+<p>Our Film Club archive brings together over 100 films
+watched and discussed by our members.</p>
+<p>Explore films, directors, actors, genres and decades
+of cinema history.</p>
+<p>Our new digital archive is currently in development.</p>
+<p>A non-commercial project for film enthusiasts.</p>
+</body>
+</html>
